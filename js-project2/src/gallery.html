@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoundCraft — Галерея инструментов (300×300)</title>
+  <link rel="stylesheet" href="./dist/style.css">
+  <link rel="stylesheet" href="./dist/mobile.css">
+</head>
+<body class="page" data-page="gallery">
+  <header class="header">
+    <div class="header__top">
+      <a href="./index.html" class="header__logo">
+        <span class="header__logo-mark" aria-hidden="true">SC</span>
+        <span class="header__logo-text">SoundCraft</span>
+      </a>
+
+      <button
+        type="button"
+        class="header__burger"
+        id="burgerBtn"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--has-submenu">
+            <a href="./index.html" class="nav__link">Каталог</a>
+            <ul class="nav__submenu" aria-label="Категории инструментов">
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=all" class="nav__submenu-link">Все инструменты</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=acoustic-guitars" class="nav__submenu-link">Акустические гитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=electric-guitars" class="nav__submenu-link">Электрогитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=bass-guitars" class="nav__submenu-link">Бас-гитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=drums" class="nav__submenu-link">Барабаны и ударные</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=pianos" class="nav__submenu-link">Рояли и пианино</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=synthesizers" class="nav__submenu-link">Синтезаторы</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=midi-keyboards" class="nav__submenu-link">MIDI-клавиатуры</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=amps" class="nav__submenu-link">Комбики и усилители</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=mixers" class="nav__submenu-link">Микшеры и студия</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a href="./gallery.html" class="nav__link nav__link--active">Галерея</a>
+          </li>
+          <li class="nav__item">
+            <a href="./contacts.html" class="nav__link">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <section class="slider" id="heroSlider" aria-label="Промо-слайдер">
+      <div class="slider__viewport">
+        <div class="slider__track" id="sliderTrack">
+          <article class="slider__slide">
+            <img src="./assets/images/slide-1.svg" alt="Акустические и электрогитары" class="slider__image">
+          </article>
+          <article class="slider__slide">
+            <img src="./assets/images/slide-2.svg" alt="Рояли, акустические и цифровые пианино" class="slider__image">
+          </article>
+          <article class="slider__slide">
+            <img src="./assets/images/slide-3.svg" alt="Барабаны, комбики, усилители и микшеры" class="slider__image">
+          </article>
+        </div>
+      </div>
+
+      <button type="button" class="slider__btn slider__btn--prev" id="sliderPrev" aria-label="Предыдущий слайд">
+        &#8249;
+      </button>
+      <button type="button" class="slider__btn slider__btn--next" id="sliderNext" aria-label="Следующий слайд">
+        &#8250;
+      </button>
+
+      <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Индикаторы слайдера"></div>
+    </section>
+  </header>
+
+  <nav class="breadcrumbs" id="breadcrumbs" aria-label="Хлебные крошки"></nav>
+
+  <main class="content" id="main">
+    <div class="content__inner">
+      <section class="gallery" aria-labelledby="galleryTitle">
+        <header class="gallery__header">
+          <div>
+            <h1 class="gallery__title" id="galleryTitle">Галерея шоурума (300 × 300 px)</h1>
+            <p class="gallery__subtitle">
+              Изображения с разными исходными пропорциями в фиксированной сетке 300 × 300 px.
+              Выберите режим масштабирования:
+            </p>
+          </div>
+
+          <div class="gallery__modes" id="galleryModes" role="group" aria-label="Режим отображения изображений">
+            <button type="button" class="button button--primary" data-fit="cover">
+              Cover (обрезка)
+            </button>
+            <button type="button" class="button button--secondary" data-fit="contain">
+              Contain (целиком)
+            </button>
+            <button type="button" class="button button--secondary" data-fit="fill">
+              Fill (растяжение)
+            </button>
+          </div>
+        </header>
+
+        <div class="gallery__grid" id="galleryGrid">
+          <article class="gallery__card">
+            <figure class="gallery__frame">
+              <img
+                src="./assets/images/yamaha-acoustic.jpg"
+                alt="Акустическая гитара Yamaha F310 Tobacco Sunburst"
+                class="gallery__image gallery__image--cover"
+              >
+            </figure>
+            <div class="gallery__caption">
+              <h2 class="gallery__card-title">Yamaha F310 Tobacco Sunburst</h2>
+              <p class="gallery__card-meta">Артикул: YAM-F310-TBS · Студийное фото 4:3</p>
+            </div>
+          </article>
+
+          <article class="gallery__card">
+            <figure class="gallery__frame">
+              <img
+                src="./assets/images/gibson-lespaul.jpg"
+                alt="Электрогитара Gibson Les Paul Standard '60s"
+                class="gallery__image gallery__image--cover"
+              >
+            </figure>
+            <div class="gallery__caption">
+              <h2 class="gallery__card-title">Gibson Les Paul Standard '60s</h2>
+              <p class="gallery__card-meta">Артикул: GIB-LP60-STD · Студийное фото 4:3</p>
+            </div>
+          </article>
+
+          <article class="gallery__card">
+            <figure class="gallery__frame">
+              <img
+                src="./assets/images/piano-grand.jpg"
+                alt="Рояль Yamaha GB1K / Kawai"
+                class="gallery__image gallery__image--cover"
+              >
+            </figure>
+            <div class="gallery__caption">
+              <h2 class="gallery__card-title">Yamaha GB1K / Kawai K-300</h2>
+              <p class="gallery__card-meta">Артикул: YAM-GB1K-SLN · Студийное фото 4:3</p>
+            </div>
+          </article>
+
+          <article class="gallery__card">
+            <figure class="gallery__frame">
+              <img
+                src="./assets/images/gallery-tall.svg"
+                alt="Вертикальный стенд электрогитары 450x900"
+                class="gallery__image gallery__image--cover"
+              >
+            </figure>
+            <div class="gallery__caption">
+              <h2 class="gallery__card-title">Гриф и корпус (вертикальный)</h2>
+              <p class="gallery__card-meta">Исходник: 450 × 900 px (1:2)</p>
+            </div>
+          </article>
+
+          <article class="gallery__card">
+            <figure class="gallery__frame">
+              <img
+                src="./assets/images/drums-kit.jpg"
+                alt="Ударная установка Tama Imperialstar"
+                class="gallery__image gallery__image--cover"
+              >
+            </figure>
+            <div class="gallery__caption">
+              <h2 class="gallery__card-title">Tama Imperialstar 5-Piece</h2>
+              <p class="gallery__card-meta">Артикул: TAM-IMP5-BLK · Студийное фото 4:3</p>
+            </div>
+          </article>
+
+          <article class="gallery__card">
+            <figure class="gallery__frame">
+              <img
+                src="./assets/images/gallery-ultra-wide.svg"
+                alt="Студийная микшерная консоль 1000x400"
+                class="gallery__image gallery__image--cover"
+              >
+            </figure>
+            <div class="gallery__caption">
+              <h2 class="gallery__card-title">Микшерная консоль (панорама)</h2>
+              <p class="gallery__card-meta">Исходник: 1000 × 400 px (5:2)</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p class="footer__text">&copy; 2026 SoundCraft Music Store. Все права защищены.</p>
+        <p class="footer__meta">Акустика, клавишные, ударные и студийное оборудование</p>
+      </footer>
+    </div>
+  </main>
+
+  <script defer src="./dist/bundle.js"></script>
+</body>
+</html>

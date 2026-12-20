@@ -1,0 +1,2382 @@
+[
+  {
+    "id": 1,
+    "sku": "YAM-F310-TBS",
+    "name": "Yamaha F310 Tobacco Sunburst",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Yamaha",
+    "price": 24900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-1-1.jpg",
+    "description": "Полноразмерный дредноут с верхней декой из ели и ярким сбалансированным тембром. Идеален как для обучения, так и для студийной записи.",
+    "specs": {
+      "Форма корпуса": "Дредноут (Western)",
+      "Верхняя дека": "Ель",
+      "Нижняя дека и обечайка": "Меранти",
+      "Гриф": "Нато, накладка палисандр",
+      "Количество ладов": "20",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-1-1.jpg",
+      "./assets/images/products/item-1-2.jpg",
+      "./assets/images/products/item-1-w3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "sku": "TAY-214CE-RW",
+    "name": "Taylor 214ce Rosewood",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Taylor",
+    "price": 139000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-2-1.jpg",
+    "description": "Электроакустическая гитара формы Grand Auditorium с массивом ситхинской ели, венецианским вырезом и фирменным пьезодатчиком Expression System 2.",
+    "specs": {
+      "Форма корпуса": "Grand Auditorium с вырезом",
+      "Верхняя дека": "Массив ситхинской ели",
+      "Нижняя дека и обечайка": "Слоистый палисандр",
+      "Электроника": "Taylor ES2",
+      "Комплектация": "Фирменный чехол Taylor",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-2-1.jpg",
+      "./assets/images/products/item-2-2.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "sku": "FEN-CD60S-NAT",
+    "name": "Fender CD-60S Natural",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Fender",
+    "price": 32500,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-3-1.jpg",
+    "description": "Акустическая гитара с цельной верхней декой из ели и удобным профилем грифа Easy-to-Play со скруглёнными краями накладки.",
+    "specs": {
+      "Форма корпуса": "Дредноут",
+      "Верхняя дека": "Массив ели",
+      "Нижняя дека и обечайка": "Красное дерево",
+      "Гриф": "Красное дерево, орех",
+      "Мензура": "643 мм",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-3-1.jpg",
+      "./assets/images/products/item-3-3.jpg",
+      "./assets/images/products/item-3-w3.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "sku": "COR-E70-OP",
+    "name": "Cort Earth 70 Open Pore",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Cort",
+    "price": 27400,
+    "rating": 4.6,
+    "inStock": false,
+    "image": "./assets/images/products/item-4-1.jpg",
+    "description": "Классический дредноут с открытым матовым лаком Open Pore для максимального резонанса корпуса и лёгкости инструмента.",
+    "specs": {
+      "Форма корпуса": "Дредноут",
+      "Верхняя дека": "Массив ели",
+      "Нижняя дека и обечайка": "Красное дерево",
+      "Покрытие": "Open Pore (матовое)",
+      "Количество ладов": "20",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-4-1.jpg",
+      "./assets/images/products/item-4-2.jpg",
+      "./assets/images/products/item-4-3.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "sku": "FEN-STRAT-HSS",
+    "name": "Fender Player Stratocaster HSS",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Fender",
+    "price": 98500,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-5-w1.jpg",
+    "description": "Универсальная электрогитара мексиканского производства с двумя синглами Player Series и мощным бриджевым хамбакером Alnico II.",
+    "specs": {
+      "Корпус": "Ольха",
+      "Гриф": "Клён, профиль Modern C",
+      "Звукосниматели": "HSS (Alnico V / II)",
+      "Бридж": "2-Point Synchronized Tremolo",
+      "Количество ладов": "22 Medium Jumbo",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-5-w1.jpg",
+      "./assets/images/products/item-5-w2.jpg",
+      "./assets/images/products/item-5-w3.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "sku": "GIB-LP60-STD",
+    "name": "Gibson Les Paul Standard '60s",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Gibson",
+    "price": 265000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-6-1.jpg",
+    "description": "Легендарный инструмент из красного дерева с топом из волнистого клёна класса AA, тонким грифом SlimTaper и датчиками Burstbucker '61.",
+    "specs": {
+      "Корпус": "Махагони + топ фигурный клён AA",
+      "Гриф": "Махагони, SlimTaper, палисандр",
+      "Звукосниматели": "2 × Burstbucker 61R / 61T",
+      "Страна производства": "США",
+      "Комплектация": "Жёсткий кейс Gibson",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-6-1.jpg",
+      "./assets/images/products/item-6-2.jpg",
+      "./assets/images/products/item-6-3.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "sku": "IBZ-RG550-GEN",
+    "name": "Ibanez RG550 Genesis",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Ibanez",
+    "price": 118000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-7-1.jpg",
+    "description": "Культовый суперстрат японской серии Genesis Collection со скоростным 5-слойным грифом Super Wizard и тремоло Edge.",
+    "specs": {
+      "Корпус": "Липа",
+      "Гриф": "5-слойный клён/орех Super Wizard",
+      "Звукосниматели": "H-S-H (V7 / S1 / V8)",
+      "Бридж": "Edge Locking Tremolo",
+      "Страна производства": "Япония",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-7-1.jpg",
+      "./assets/images/products/item-7-2.jpg",
+      "./assets/images/products/item-7-3.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "sku": "PRS-SE24-CHR",
+    "name": "PRS SE Custom 24 Charcoal",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "PRS",
+    "price": 94000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-8-w1.jpg",
+    "description": "24 лада с фирменными инкрустациями в виде птиц, отсечка катушек push/pull и эргономичный корпус из красного дерева с кленовым топом.",
+    "specs": {
+      "Корпус": "Махагони + шпон огненного клёна",
+      "Гриф": "Клён, Wide Thin, 24 лада",
+      "Звукосниматели": "2 × PRS 85/15 S (отсечка)",
+      "Бридж": "PRS Patented Tremolo",
+      "Комплектация": "Фирменный чехол PRS",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-8-w1.jpg",
+      "./assets/images/products/item-8-w2.jpg",
+      "./assets/images/products/item-8-w3.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "sku": "TAM-IMP5-BLK",
+    "name": "Tama Imperialstar 5-Piece",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Tama",
+    "price": 89000,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-9-1.jpg",
+    "description": "Полная акустическая ударная установка из 5 барабанов (бочка 22\", томы 10\" и 12\", напольный том 16\", малый 14\") со стойками и тарелками.",
+    "specs": {
+      "Материал корпусов": "Тополь (6 слоёв, 8 мм)",
+      "Бас-барабан": "22\" × 16\"",
+      "Томы и малый": "10\", 12\", 16\", 14\" × 5\"",
+      "Фурнитура": "Стойки, педаль и стул в комплекте",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-9-1.jpg",
+      "./assets/images/products/item-9-2.jpg",
+      "./assets/images/products/item-9-w3.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "sku": "ROL-TD17-KVX2",
+    "name": "Roland TD-17KVX2 V-Drums",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Roland",
+    "price": 189000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/real/drums-1.jpg",
+    "description": "Электронная ударная установка с двухслойными сетчатыми пэдами, стойкой для хай-хэта и звуковым модулем TD-17 с Bluetooth.",
+    "specs": {
+      "Звуковой модуль": "Roland TD-17 (70 наборов)",
+      "Малый барабан": "PDX-12 (12\" сетка)",
+      "Томы": "3 × PDX-8 (8\" сетка)",
+      "Тарелки": "VH-10, 2 × CY-12C-T, CY-14R-T",
+      "Интерфейсы": "USB Audio/MIDI, Bluetooth",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/real/drums-1.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "sku": "PRL-EXX725-S",
+    "name": "Pearl Export EXX725S",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Pearl",
+    "price": 96500,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-11-w1.jpg",
+    "description": "Самая популярная серия ударных в мире с корпусами из тополя и азиатского красного дерева и системой подвеса томов Opti-Loc.",
+    "specs": {
+      "Материал корпусов": "Тополь / махагони (SST)",
+      "Бас-барабан": "22\" × 18\"",
+      "Подвес томов": "Opti-Loc Mounting System",
+      "Хардвер": "Серия Pearl 830 + педаль P-930",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-11-w1.jpg",
+      "./assets/images/products/item-11-w2.jpg",
+      "./assets/images/products/item-11-w3.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "sku": "ZIL-ACST-PCK",
+    "name": "Zildjian A Custom Cymbal Pack",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Zildjian",
+    "price": 112000,
+    "rating": 4.9,
+    "inStock": false,
+    "image": "./assets/images/products/item-12-1.jpg",
+    "description": "Профессиональный комплект тарелок из кованой бронзы B20 с полировкой Brilliant: хай-хэт 14\", два крэша 16\" и 18\", райд 20\".",
+    "specs": {
+      "Сплав": "Бронза B20 (80% медь, 20% олово)",
+      "Отделка": "Brilliant Finish",
+      "Состав набора": "14\" HiHat, 16\" & 18\" Crash, 20\" Ride",
+      "Страна производства": "США",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-12-1.jpg",
+      "./assets/images/products/item-12-2.jpg",
+      "./assets/images/products/item-12-3.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "sku": "YAM-GB1K-SLN",
+    "name": "Yamaha GB1K Silent Grand Piano",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Yamaha",
+    "price": 1450000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-13-1.jpg",
+    "description": "Компактный кабинетный акустический рояль длиной 151 см с системой бесшумной игры Silent Piano и сэмплированием CFX.",
+    "specs": {
+      "Тип": "Кабинетный акустический рояль",
+      "Длина": "151 см",
+      "Клавиатура": "88 клавиш (акрил / фенол)",
+      "Система Silent": "SH3 (игра в наушниках)",
+      "Отделка": "Чёрный полированный (PE)",
+      "Гарантия": "60 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-13-1.jpg",
+      "./assets/images/products/item-13-2.jpg",
+      "./assets/images/products/item-13-3.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "sku": "KAW-K300-UPR",
+    "name": "Kawai K-300 Acoustic Upright",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Kawai",
+    "price": 680000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/kawai-k300.jpg",
+    "description": "Акустическое пианино высотой 122 см с карбоновой механикой Millennium III, обеспечивающей исключительную отзывчивость и стабильность.",
+    "specs": {
+      "Высота": "122 см",
+      "Механика": "Millennium III (ABS-Carbon)",
+      "Резонансная дека": "Массив ели",
+      "Педали": "3 (латунь, модератор)",
+      "Страна производства": "Япония / Индонезия",
+      "Гарантия": "60 месяцев"
+    },
+    "images": [
+      "./assets/images/kawai-k300.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "sku": "ROL-FP30X-BK",
+    "name": "Roland FP-30X Digital Piano",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Roland",
+    "price": 84900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-15-1.jpg",
+    "description": "Компактное цифровое пианино с молоточковой клавиатурой PHA-4 Standard, полифонией 256 голосов и встроенной акустикой 2×11 Вт.",
+    "specs": {
+      "Клавиатура": "88 клавиш, PHA-4 Standard",
+      "Звуковой движок": "SuperNATURAL Piano",
+      "Полифония": "256 голосов",
+      "Беспроводная связь": "Bluetooth Audio & MIDI",
+      "Вес": "14.8 кг",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-15-1.jpg",
+      "./assets/images/products/item-15-2.jpg",
+      "./assets/images/products/item-15-3.jpg"
+    ]
+  },
+  {
+    "id": 16,
+    "sku": "CAS-PX1100-BK",
+    "name": "Casio Privia PX-S1100",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Casio",
+    "price": 69500,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-16-1.jpg",
+    "description": "Самое компактное в мире цифровое пианино с полноразмерной взвешенной клавиатурой Smart Scaled Hammer Action и сенсорной панелью.",
+    "specs": {
+      "Клавиатура": "88 клавиш, Smart Scaled Hammer",
+      "Полифония": "192 голоса",
+      "Акустика": "2 × 8 Вт",
+      "Питание": "От сети или 6 батареек AA",
+      "Вес": "11.2 кг",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-16-1.jpg",
+      "./assets/images/products/item-16-2.jpg",
+      "./assets/images/products/item-16-w3.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "sku": "STW-MODM-BLK",
+    "name": "Steinway & Sons Model M",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Steinway",
+    "price": 4950000,
+    "rating": 5,
+    "inStock": false,
+    "image": "./assets/images/products/item-17-w1.jpg",
+    "description": "Концертно-салонный рояль ручной сборки длиной 170 см с запатентованной диафрагмальной декой и неповторимым певучим тембром.",
+    "specs": {
+      "Длина": "170 см",
+      "Дека": "Ситхинская ель (диафрагмальная)",
+      "Футор": "Многослойный клён",
+      "Страна производства": "Германия (Гамбург)",
+      "Гарантия": "60 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-17-w1.jpg",
+      "./assets/images/products/item-17-w2.jpg",
+      "./assets/images/products/item-17-w3.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "sku": "MAR-DSL40-CR",
+    "name": "Marshall DSL40CR Tube Combo",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Marshall",
+    "price": 88000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-18-1.jpg",
+    "description": "Ламповый гитарный комбоусилитель 40 Вт с динамиком Celestion V-Type 12\", двумя каналами и переключением мощности на 20 Вт.",
+    "specs": {
+      "Мощность": "40 Вт / 20 Вт (ламповый)",
+      "Лампы": "4 × ECC83, 2 × EL34",
+      "Динамик": "12\" Celestion V-Type",
+      "Эффекты": "Цифровой ревербератор, петля FX",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-18-1.jpg",
+      "./assets/images/products/item-18-2.jpg",
+      "./assets/images/products/item-18-w3.jpg"
+    ]
+  },
+  {
+    "id": 19,
+    "sku": "BOS-KTN100-M2",
+    "name": "Boss Katana-100 MkII",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Boss",
+    "price": 44500,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-19-1.jpg",
+    "description": "Моделирующий гитарный комбоусилитель 100 Вт с 5 характерами звучания, встроенными эффектами Boss и аттенюатором 0.5/50/100 Вт.",
+    "specs": {
+      "Мощность": "100 Вт (0.5 / 50 / 100 Вт)",
+      "Динамик": "12\" Custom Boss",
+      "Пресеты": "8 ячеек памяти Tone Setting",
+      "Подключение": "USB Audio, Line Out, Power Amp In",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-19-1.jpg",
+      "./assets/images/products/item-19-2.jpg",
+      "./assets/images/products/item-19-3.jpg"
+    ]
+  },
+  {
+    "id": 20,
+    "sku": "FEN-TWIN65-RV",
+    "name": "Fender '65 Twin Reverb",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Fender",
+    "price": 179000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-20-w1.jpg",
+    "description": "Классический ламповый комбоусилитель 85 Вт с кристальным чистым каналом, пружинным ревербератором и двумя 12\" динамиками Jensen.",
+    "specs": {
+      "Мощность": "85 Вт (полностью ламповый)",
+      "Динамики": "2 × 12\" Jensen C12K",
+      "Лампы": "4 × 12AX7, 2 × 12AT7, 4 × 6L6",
+      "Эффекты": "Пружинный ревербератор, вибрато",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-20-w1.jpg",
+      "./assets/images/products/item-20-w2.jpg",
+      "./assets/images/products/item-20-w3.jpg"
+    ]
+  },
+  {
+    "id": 21,
+    "sku": "AMP-RB115-BS",
+    "name": "Ampeg RB-115 Bass Combo",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Ampeg",
+    "price": 56000,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-21-1.jpg",
+    "description": "Басовый комбоусилитель мощностью 200 Вт с 15-дюймовым динамиком Eminence, твитером и фирменным овердрайвом Super Grit Technology.",
+    "specs": {
+      "Мощность": "200 Вт",
+      "Динамик": "15\" Eminence + ВЧ-рупор",
+      "Эквалайзер": "3-полосный + Ultra Hi / Ultra Lo",
+      "Выходы": "XLR DI, петля эффектов, наушники",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-21-1.jpg",
+      "./assets/images/products/item-21-2.jpg",
+      "./assets/images/products/item-21-3.jpg"
+    ]
+  },
+  {
+    "id": 22,
+    "sku": "AHT-ZED14-USB",
+    "name": "Allen & Heath ZED-14 Mixer",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Allen & Heath",
+    "price": 54900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-22-1.jpg",
+    "description": "14-канальный аналоговый микшерный пульт с длинноходными фейдерами 100 мм, USB-аудиоинтерфейсом и преампами DuoPre.",
+    "specs": {
+      "Каналы": "6 моно + 4 стерео",
+      "Предусилители": "DuoPre (фантом +48 В)",
+      "USB-интерфейс": "Стерео вход/выход 16-bit",
+      "Фейдеры": "100 мм ALPS",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-22-1.jpg",
+      "./assets/images/products/item-22-2.jpg",
+      "./assets/images/products/item-22-3.jpg"
+    ]
+  },
+  {
+    "id": 23,
+    "sku": "BEH-X32-CMP",
+    "name": "Behringer X32 Compact",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Behringer",
+    "price": 215000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-23-1.jpg",
+    "description": "Цифровой микшерный пульт с 17 моторизованными фейдерами, 16 преампами Midas, цветным дисплеем 7\" и 32-канальной записью по USB.",
+    "specs": {
+      "Входы": "40 входных каналов, 16 XLR Midas",
+      "Фейдеры": "17 моторизованных 100 мм",
+      "Шины": "25 микс-шин, 8 DCA",
+      "Аудиоинтерфейс": "32 × 32 USB 2.0",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-23-1.jpg",
+      "./assets/images/products/item-23-2.jpg",
+      "./assets/images/products/item-23-w3.jpg"
+    ]
+  },
+  {
+    "id": 24,
+    "sku": "YAM-MG10-XU",
+    "name": "Yamaha MG10XU",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Yamaha",
+    "price": 26900,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-24-2.jpg",
+    "description": "Компактный 10-канальный микшер в металлическом корпусе с процессором эффектов SPX (24 программы) и компрессорами одной ручкой.",
+    "specs": {
+      "Каналы": "10 (4 микрофонных + 3 стерео)",
+      "Предусилители": "D-PRE класса A",
+      "Процессор эффектов": "SPX (24 алгоритма)",
+      "USB": "24-бит / 192 кГц (2×2)",
+      "Гарантия": "12 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-24-2.jpg",
+      "./assets/images/products/item-24-3.jpg",
+      "./assets/images/products/item-24-w3.jpg"
+    ]
+  },
+  {
+    "id": 25,
+    "sku": "FOC-SC4I4-G4",
+    "name": "Focusrite Scarlett 4i4 4th Gen",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Focusrite",
+    "price": 36500,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-25-1.jpg",
+    "description": "Студийный USB-C аудиоинтерфейс 4×4 четвёртого поколения с ультрачистыми преампами (69 дБ усиления), режимом Air и динамическим диапазоном 120 дБ.",
+    "specs": {
+      "Каналы": "4 входа / 4 выхода",
+      "Преобразование": "24-бит / 192 кГц (120 дБ)",
+      "Режим Air": "Presence & Harmonic Drive",
+      "MIDI": "In / Out (5-pin DIN)",
+      "Гарантия": "36 месяцев"
+    },
+    "images": [
+      "./assets/images/products/item-25-1.jpg",
+      "./assets/images/products/item-25-2.jpg",
+      "./assets/images/products/item-25-w3.jpg"
+    ]
+  },
+  {
+    "id": 26,
+    "sku": "YAM-FG800-NT",
+    "name": "Yamaha FG800 Natural",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Yamaha",
+    "price": 34900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-26-w1.jpg",
+    "description": "Дредноут с массивом ситхинской ели и фестончатыми пружинами деки.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-FG800-NT",
+      "Категория": "Акустические гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-26-w1.jpg",
+      "./assets/images/products/item-26-w2.jpg",
+      "./assets/images/products/item-26-w3.jpg"
+    ]
+  },
+  {
+    "id": 27,
+    "sku": "TAK-GD20-NS",
+    "name": "Takamine GD20-NS",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Takamine",
+    "price": 42500,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-27-1.jpg",
+    "description": "Тёплое и бархатистое звучание благодаря верхней деке из массива кедра.",
+    "specs": {
+      "Бренд": "Takamine",
+      "Артикул": "TAK-GD20-NS",
+      "Категория": "Акустические гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-27-1.jpg",
+      "./assets/images/products/item-27-2.jpg",
+      "./assets/images/products/item-27-w3.jpg"
+    ]
+  },
+  {
+    "id": 28,
+    "sku": "MAR-D28-STD",
+    "name": "Martin D-28 Standard",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Martin",
+    "price": 349000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-28-1.jpg",
+    "description": "Эталонный американский дредноут с массивом ели и восточно-индийского палисандра.",
+    "specs": {
+      "Бренд": "Martin",
+      "Артикул": "MAR-D28-STD",
+      "Категория": "Акустические гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-28-1.jpg",
+      "./assets/images/products/item-28-w2.jpg",
+      "./assets/images/products/item-28-w3.jpg"
+    ]
+  },
+  {
+    "id": 29,
+    "sku": "GIB-J45-VS",
+    "name": "Gibson J-45 Standard Vintage Sunburst",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Gibson",
+    "price": 289000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-29-1.jpg",
+    "description": "Легендарный дредноут Round Shoulder с пьезодатчиком LR Baggs VTC.",
+    "specs": {
+      "Бренд": "Gibson",
+      "Артикул": "GIB-J45-VS",
+      "Категория": "Акустические гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-29-1.jpg",
+      "./assets/images/products/item-29-2.jpg",
+      "./assets/images/products/item-29-3.jpg"
+    ]
+  },
+  {
+    "id": 30,
+    "sku": "EPI-DR100-EB",
+    "name": "Epiphone DR-100 Ebony",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Epiphone",
+    "price": 19900,
+    "rating": 4.6,
+    "inStock": true,
+    "image": "./assets/images/products/item-30-1.jpg",
+    "description": "Доступная полноразмерная акустическая гитара с надёжными колками.",
+    "specs": {
+      "Бренд": "Epiphone",
+      "Артикул": "EPI-DR100-EB",
+      "Категория": "Акустические гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-30-1.jpg",
+      "./assets/images/products/item-30-2.jpg",
+      "./assets/images/products/item-30-3.jpg"
+    ]
+  },
+  {
+    "id": 31,
+    "sku": "SIG-OME-15",
+    "name": "Sigma OME All-Mahogany",
+    "category": "acoustic-guitars",
+    "categoryLabel": "Акустические гитары",
+    "brand": "Sigma",
+    "price": 38900,
+    "rating": 4.8,
+    "inStock": false,
+    "image": "./assets/images/real/acoustic-guitars-6.jpg",
+    "description": "Компактный корпус Orchestra с верхней декой из массива красного дерева.",
+    "specs": {
+      "Бренд": "Sigma",
+      "Артикул": "SIG-OME-15",
+      "Категория": "Акустические гитары",
+      "Наличие": "Под заказ (7–14 дней)",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/real/acoustic-guitars-6.jpg"
+    ]
+  },
+  {
+    "id": 32,
+    "sku": "FEN-TELE-BTR",
+    "name": "Fender Player Telecaster Butterscotch",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Fender",
+    "price": 96500,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-32-w1.jpg",
+    "description": "Классический Telecaster с двумя синглами Alnico V и бриджем со струнами сквозь корпус.",
+    "specs": {
+      "Бренд": "Fender",
+      "Артикул": "FEN-TELE-BTR",
+      "Категория": "Электрогитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-32-w1.jpg",
+      "./assets/images/products/item-32-w2.jpg",
+      "./assets/images/products/item-32-w3.jpg"
+    ]
+  },
+  {
+    "id": 33,
+    "sku": "GIB-SG-STD",
+    "name": "Gibson SG Standard Heritage Cherry",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Gibson",
+    "price": 199000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-33-w1.jpg",
+    "description": "Лёгкий корпус из махагони с двойным вырезом и хамбакерами 490R/490T.",
+    "specs": {
+      "Бренд": "Gibson",
+      "Артикул": "GIB-SG-STD",
+      "Категория": "Электрогитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-33-w1.jpg",
+      "./assets/images/products/item-33-w2.jpg",
+      "./assets/images/products/item-33-w3.jpg"
+    ]
+  },
+  {
+    "id": 34,
+    "sku": "ESP-EC1000-BLK",
+    "name": "ESP LTD EC-1000 Vintage Black",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "ESP",
+    "price": 112000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-34-w1.jpg",
+    "description": "Инструмент для тяжёлой музыки с активными звукоснимателями EMG 81/60.",
+    "specs": {
+      "Бренд": "ESP",
+      "Артикул": "ESP-EC1000-BLK",
+      "Категория": "Электрогитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-34-w1.jpg",
+      "./assets/images/products/item-34-w2.jpg",
+      "./assets/images/products/item-34-w3.jpg"
+    ]
+  },
+  {
+    "id": 35,
+    "sku": "JAC-SL2-BLK",
+    "name": "Jackson Pro Series Soloist SL2",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Jackson",
+    "price": 124000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-35-1.jpg",
+    "description": "Сквозной гриф, Floyd Rose 1000 и хамбакеры Seymour Duncan Distortion.",
+    "specs": {
+      "Бренд": "Jackson",
+      "Артикул": "JAC-SL2-BLK",
+      "Категория": "Электрогитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-35-1.jpg",
+      "./assets/images/products/item-35-2.jpg",
+      "./assets/images/products/item-35-3.jpg"
+    ]
+  },
+  {
+    "id": 36,
+    "sku": "YAM-PAC612-V2",
+    "name": "Yamaha Pacifica 612VIIFM",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Yamaha",
+    "price": 79900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-36-1.jpg",
+    "description": "Универсальная конфигурация HSS Seymour Duncan, локовые колки Grover и тремоло Wilkinson.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-PAC612-V2",
+      "Категория": "Электрогитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-36-1.jpg",
+      "./assets/images/products/item-36-2.jpg",
+      "./assets/images/products/item-36-w3.jpg"
+    ]
+  },
+  {
+    "id": 37,
+    "sku": "SCH-HELL-C1",
+    "name": "Schecter Hellraiser C-1 FR",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Schecter",
+    "price": 109000,
+    "rating": 4.7,
+    "inStock": false,
+    "image": "./assets/images/products/item-37-1.jpg",
+    "description": "Вклеенный гриф, 24 лада X-Jumbo и датчики EMG 81TW/89 с отсечкой.",
+    "specs": {
+      "Бренд": "Schecter",
+      "Артикул": "SCH-HELL-C1",
+      "Категория": "Электрогитары",
+      "Наличие": "Под заказ (7–14 дней)",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-37-1.jpg",
+      "./assets/images/products/item-37-2.jpg",
+      "./assets/images/products/item-37-3.jpg"
+    ]
+  },
+  {
+    "id": 38,
+    "sku": "FEN-JBASS-3TS",
+    "name": "Fender Player Jazz Bass 3-Tone Sunburst",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Fender",
+    "price": 102000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-38-w1.jpg",
+    "description": "Классический 4-струнный Jazz Bass с двумя синглами Alnico V и тонким грифом.",
+    "specs": {
+      "Бренд": "Fender",
+      "Артикул": "FEN-JBASS-3TS",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-38-w1.jpg",
+      "./assets/images/products/item-38-w2.jpg",
+      "./assets/images/products/item-38-w3.jpg"
+    ]
+  },
+  {
+    "id": 39,
+    "sku": "FEN-PBASS-BLK",
+    "name": "Fender Player Precision Bass Black",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Fender",
+    "price": 99000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-39-w1.jpg",
+    "description": "Легендарный пробивной тон сплит-койла Precision Bass для рок- и поп-микса.",
+    "specs": {
+      "Бренд": "Fender",
+      "Артикул": "FEN-PBASS-BLK",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-39-w1.jpg",
+      "./assets/images/products/item-39-w2.jpg",
+      "./assets/images/products/item-39-w3.jpg"
+    ]
+  },
+  {
+    "id": 40,
+    "sku": "YAM-TRBX304-BK",
+    "name": "Yamaha TRBX304 Black",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Yamaha",
+    "price": 46900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-40-1.jpg",
+    "description": "4-струнный бас с активным 2-полосным эквалайзером и переключателем Performance EQ.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-TRBX304-BK",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-40-1.jpg",
+      "./assets/images/products/item-40-2.jpg",
+      "./assets/images/products/item-40-w3.jpg"
+    ]
+  },
+  {
+    "id": 41,
+    "sku": "YAM-BB434-TBS",
+    "name": "Yamaha BB434 Tobacco Brown Sunburst",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Yamaha",
+    "price": 62900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-41-1.jpg",
+    "description": "Болчёный гриф на 6 винтах, датчики V5 Alnico и винтажный стиль серии BB.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-BB434-TBS",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-41-1.jpg",
+      "./assets/images/products/item-41-2.jpg",
+      "./assets/images/products/item-41-3.jpg"
+    ]
+  },
+  {
+    "id": 42,
+    "sku": "IBZ-SR500E-BM",
+    "name": "Ibanez SR500E Brown Mahogany",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Ibanez",
+    "price": 78500,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-42-1.jpg",
+    "description": "Ультратонкий 5-слойный гриф, датчики Bartolini BH2 и 3-полосный преамп.",
+    "specs": {
+      "Бренд": "Ibanez",
+      "Артикул": "IBZ-SR500E-BM",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-42-1.jpg",
+      "./assets/images/products/item-42-2.jpg",
+      "./assets/images/products/item-42-3.jpg"
+    ]
+  },
+  {
+    "id": 43,
+    "sku": "MM-STING4-MNT",
+    "name": "Sterling by Music Man StingRay Ray4",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Music Man",
+    "price": 49900,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-43-1.jpg",
+    "description": "Узнаваемый фанковый рык бриджевого хамбакера с активным 2-полосным преампом.",
+    "specs": {
+      "Бренд": "Music Man",
+      "Артикул": "MM-STING4-MNT",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-43-1.jpg",
+      "./assets/images/products/item-43-2.jpg",
+      "./assets/images/products/item-43-3.jpg"
+    ]
+  },
+  {
+    "id": 44,
+    "sku": "SQ-CV70-JB",
+    "name": "Squier Classic Vibe 70s Jazz Bass",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Squier",
+    "price": 54900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-44-1.jpg",
+    "description": "Винтажный дизайн 70-х с блочными инкрустациями на кленовой накладке.",
+    "specs": {
+      "Бренд": "Squier",
+      "Артикул": "SQ-CV70-JB",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-44-1.jpg",
+      "./assets/images/products/item-44-2.jpg",
+      "./assets/images/products/item-44-3.jpg"
+    ]
+  },
+  {
+    "id": 45,
+    "sku": "COR-ACT5-OPB",
+    "name": "Cort Action V Plus 5-String",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Cort",
+    "price": 32900,
+    "rating": 4.6,
+    "inStock": true,
+    "image": "./assets/images/products/item-45-w1.jpg",
+    "description": "Доступный 5-струнный бас с активной электроникой и эргономичным корпусом.",
+    "specs": {
+      "Бренд": "Cort",
+      "Артикул": "COR-ACT5-OPB",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-45-w1.jpg",
+      "./assets/images/products/item-45-w2.jpg",
+      "./assets/images/products/item-45-w3.jpg"
+    ]
+  },
+  {
+    "id": 46,
+    "sku": "GIB-THUNDER-EB",
+    "name": "Gibson Thunderbird Bass Heritage",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Gibson",
+    "price": 245000,
+    "rating": 4.9,
+    "inStock": false,
+    "image": "./assets/images/products/item-46-1.jpg",
+    "description": "Сквозной 9-слойный гриф махагони/орех и мощные хамбакеры Rhythm & Lead.",
+    "specs": {
+      "Бренд": "Gibson",
+      "Артикул": "GIB-THUNDER-EB",
+      "Категория": "Бас-гитары",
+      "Наличие": "Под заказ (7–14 дней)",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-46-1.jpg",
+      "./assets/images/products/item-46-2.jpg",
+      "./assets/images/products/item-46-3.jpg"
+    ]
+  },
+  {
+    "id": 47,
+    "sku": "SIR-V7-ALDER",
+    "name": "Sire Marcus Miller V7 Alder 4",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Sire",
+    "price": 74900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-47-w1.jpg",
+    "description": "Преамп Marcus Heritage-3 с параметрической серединой и скруглёнными краями накладки.",
+    "specs": {
+      "Бренд": "Sire",
+      "Артикул": "SIR-V7-ALDER",
+      "Категория": "Бас-гитары",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-47-w1.jpg",
+      "./assets/images/products/item-47-w2.jpg",
+      "./assets/images/products/item-47-w3.jpg"
+    ]
+  },
+  {
+    "id": 48,
+    "sku": "YAM-RYDEEN-BLK",
+    "name": "Yamaha Rydeen 5-Piece Drum Set",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Yamaha",
+    "price": 79900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-48-w1.jpg",
+    "description": "Надёжная 5-барабанная установка Yamaha с шаровыми держателями томов и стойками.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-RYDEEN-BLK",
+      "Категория": "Барабаны и ударные",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-48-w1.jpg",
+      "./assets/images/products/item-48-w2.jpg",
+      "./assets/images/products/item-48-w3.jpg"
+    ]
+  },
+  {
+    "id": 49,
+    "sku": "MAP-MARS-5P",
+    "name": "Mapex Mars 5-Piece Birch Shell Pack",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Mapex",
+    "price": 84500,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-49-1.jpg",
+    "description": "100% берёзовые корпуса со скошенной кромкой SONIClear для быстрой настройки.",
+    "specs": {
+      "Бренд": "Mapex",
+      "Артикул": "MAP-MARS-5P",
+      "Категория": "Барабаны и ударные",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-49-1.jpg",
+      "./assets/images/products/item-49-2.jpg",
+      "./assets/images/products/item-49-3.jpg"
+    ]
+  },
+  {
+    "id": 50,
+    "sku": "ALES-NITRO-MAX",
+    "name": "Alesis Nitro Max Kit",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Alesis",
+    "price": 54900,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-50-1.jpg",
+    "description": "Тихая электронная ударная установка с сетчатыми пэдами и Bluetooth-приёмником.",
+    "specs": {
+      "Бренд": "Alesis",
+      "Артикул": "ALES-NITRO-MAX",
+      "Категория": "Барабаны и ударные",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-50-1.jpg",
+      "./assets/images/products/item-50-3.jpg",
+      "./assets/images/products/item-50-w3.jpg"
+    ]
+  },
+  {
+    "id": 51,
+    "sku": "ROL-TD07-DMK",
+    "name": "Roland TD-07DMK V-Drums",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Roland",
+    "price": 109000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-51-2.jpg",
+    "description": "Компактная электронная установка с двухслойными сетками и USB Audio/MIDI.",
+    "specs": {
+      "Бренд": "Roland",
+      "Артикул": "ROL-TD07-DMK",
+      "Категория": "Барабаны и ударные",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-51-2.jpg",
+      "./assets/images/products/item-51-3.jpg",
+      "./assets/images/products/item-51-w3.jpg"
+    ]
+  },
+  {
+    "id": 52,
+    "sku": "SAB-XSR-PACK",
+    "name": "Sabian XSR Performance Cymbal Set",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Sabian",
+    "price": 76500,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-52-w1.jpg",
+    "description": "Универсальный комплект тарелок из бронзы B20: 14\" Hats, 16\" Crash, 20\" Ride.",
+    "specs": {
+      "Бренд": "Sabian",
+      "Артикул": "SAB-XSR-PACK",
+      "Категория": "Барабаны и ударные",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-52-w1.jpg",
+      "./assets/images/products/item-52-w2.jpg"
+    ]
+  },
+  {
+    "id": 53,
+    "sku": "GRE-CAT-MAPLE",
+    "name": "Gretsch Catalina Maple 5-Piece",
+    "category": "drums",
+    "categoryLabel": "Барабаны и ударные",
+    "brand": "Gretsch",
+    "price": 135000,
+    "rating": 4.9,
+    "inStock": false,
+    "image": "./assets/images/products/item-53-1.jpg",
+    "description": "7-слойные кленовые корпуса Gretsch Formula с кромкой 30 градусов.",
+    "specs": {
+      "Бренд": "Gretsch",
+      "Артикул": "GRE-CAT-MAPLE",
+      "Категория": "Барабаны и ударные",
+      "Наличие": "Под заказ (7–14 дней)",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-53-1.jpg",
+      "./assets/images/products/item-53-2.jpg",
+      "./assets/images/products/item-53-3.jpg"
+    ]
+  },
+  {
+    "id": 54,
+    "sku": "YAM-P145-BK",
+    "name": "Yamaha P-145 Digital Piano",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Yamaha",
+    "price": 59900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-54-1.jpg",
+    "description": "Компактное цифровое пианино с обновлённой механикой GHC (88 клавиш) и тембром CFIIIS.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-P145-BK",
+      "Категория": "Рояли и пианино",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-54-1.jpg",
+      "./assets/images/products/item-54-2.jpg",
+      "./assets/images/products/item-54-3.jpg"
+    ]
+  },
+  {
+    "id": 55,
+    "sku": "YAM-CLP735-B",
+    "name": "Yamaha Clavinova CLP-735 Black",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Yamaha",
+    "price": 249000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-55-w1.jpg",
+    "description": "Корпусное цифровое пианино с клавиатурой GrandTouch-S и бинауральным сэмплированием CFX и Bösendorfer.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-CLP735-B",
+      "Категория": "Рояли и пианино",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-55-w1.jpg"
+    ]
+  },
+  {
+    "id": 56,
+    "sku": "KAW-ES120-BK",
+    "name": "Kawai ES120 Filo Black",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Kawai",
+    "price": 78900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/real/pianos-6.jpg",
+    "description": "Портативное цифровое пианино с механикой Responsive Hammer Compact и тембрами Shigeru Kawai.",
+    "specs": {
+      "Бренд": "Kawai",
+      "Артикул": "KAW-ES120-BK",
+      "Категория": "Рояли и пианино",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/real/pianos-6.jpg"
+    ]
+  },
+  {
+    "id": 57,
+    "sku": "KAW-GL10-PEP",
+    "name": "Kawai GL-10 Baby Grand Piano",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Kawai",
+    "price": 1290000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-57-1.jpg",
+    "description": "Миньон-рояль длиной 153 см с карбоновой механикой Millennium III.",
+    "specs": {
+      "Бренд": "Kawai",
+      "Артикул": "KAW-GL10-PEP",
+      "Категория": "Рояли и пианино",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-57-1.jpg",
+      "./assets/images/products/item-57-2.jpg",
+      "./assets/images/products/item-57-3.jpg"
+    ]
+  },
+  {
+    "id": 58,
+    "sku": "YAM-U1-PE",
+    "name": "Yamaha U1 Acoustic Upright Piano",
+    "category": "pianos",
+    "categoryLabel": "Рояли и пианино",
+    "brand": "Yamaha",
+    "price": 1180000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-58-w1.jpg",
+    "description": "Легендарное японское концертное пианино высотой 121 см — стандарт музыкальных консерваторий.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-U1-PE",
+      "Категория": "Рояли и пианино",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-58-w1.jpg",
+      "./assets/images/products/item-58-w2.jpg",
+      "./assets/images/products/item-58-w3.jpg"
+    ]
+  },
+  {
+    "id": 59,
+    "sku": "YAM-MODX6-PL",
+    "name": "Yamaha MODX6+",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Yamaha",
+    "price": 189000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-59-1.jpg",
+    "description": "Мощная рабочая станция на базе движков AWM2 и FM-X с контроллером Super Knob.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-MODX6-PL",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-59-1.jpg",
+      "./assets/images/products/item-59-2.jpg",
+      "./assets/images/products/item-59-3.jpg"
+    ]
+  },
+  {
+    "id": 60,
+    "sku": "KOR-MINILOG-XD",
+    "name": "Korg Minilogue XD",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Korg",
+    "price": 74900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-60-w1.jpg",
+    "description": "4-голосный аналоговый полифонический синтезатор с цифровым мульти-движком и секвенсором.",
+    "specs": {
+      "Бренд": "Korg",
+      "Артикул": "KOR-MINILOG-XD",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-60-w1.jpg",
+      "./assets/images/products/item-60-w2.jpg",
+      "./assets/images/products/item-60-w3.jpg"
+    ]
+  },
+  {
+    "id": 61,
+    "sku": "ROL-JUNO-DS61",
+    "name": "Roland JUNO-DS61",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Roland",
+    "price": 89000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-61-1.jpg",
+    "description": "Лёгкий сценический синтезатор с вокодером, фразовыми пэдами и 1200+ тембрами.",
+    "specs": {
+      "Бренд": "Roland",
+      "Артикул": "ROL-JUNO-DS61",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-61-1.jpg",
+      "./assets/images/products/item-61-2.jpg",
+      "./assets/images/products/item-61-3.jpg"
+    ]
+  },
+  {
+    "id": 62,
+    "sku": "ROL-FANTOM-06",
+    "name": "Roland FANTOM-06",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Roland",
+    "price": 195000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-62-w1.jpg",
+    "description": "Флагманская рабочая станция с движком ZEN-Core, сэмплером и сенсорным дисплеем.",
+    "specs": {
+      "Бренд": "Roland",
+      "Артикул": "ROL-FANTOM-06",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-62-w1.jpg",
+      "./assets/images/products/item-62-w2.jpg",
+      "./assets/images/products/item-62-w3.jpg"
+    ]
+  },
+  {
+    "id": 63,
+    "sku": "NOR-STAGE4-73",
+    "name": "Nord Stage 4 Compact 73",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Nord",
+    "price": 485000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-63-1.jpg",
+    "description": "Эталонный сценический инструмент с тремя независимыми секциями: Organ, Piano и Synth.",
+    "specs": {
+      "Бренд": "Nord",
+      "Артикул": "NOR-STAGE4-73",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-63-1.jpg",
+      "./assets/images/products/item-63-2.jpg",
+      "./assets/images/products/item-63-3.jpg"
+    ]
+  },
+  {
+    "id": 64,
+    "sku": "ART-MINIFREAK",
+    "name": "Arturia MiniFreak",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Arturia",
+    "price": 66900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-64-1.jpg",
+    "description": "6-голосный гибридный полифонический синтезатор с двумя цифровыми движками и аналоговыми фильтрами.",
+    "specs": {
+      "Бренд": "Arturia",
+      "Артикул": "ART-MINIFREAK",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-64-1.jpg",
+      "./assets/images/products/item-64-2.jpg",
+      "./assets/images/products/item-64-3.jpg"
+    ]
+  },
+  {
+    "id": 65,
+    "sku": "MOO-SUB37-SUB",
+    "name": "Moog Subsequent 37",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Moog",
+    "price": 229000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-65-1.jpg",
+    "description": "Парафонический аналоговый синтезатор с классическим лестничным фильтром Moog.",
+    "specs": {
+      "Бренд": "Moog",
+      "Артикул": "MOO-SUB37-SUB",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-65-1.jpg",
+      "./assets/images/products/item-65-2.jpg",
+      "./assets/images/products/item-65-3.jpg"
+    ]
+  },
+  {
+    "id": 66,
+    "sku": "BEH-DEEPMIND12",
+    "name": "Behringer DeepMind 12",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Behringer",
+    "price": 94000,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-66-2.jpg",
+    "description": "12-голосный аналоговый синтезатор с процессором эффектов TC Electronic и матрицей модуляции.",
+    "specs": {
+      "Бренд": "Behringer",
+      "Артикул": "BEH-DEEPMIND12",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-66-2.jpg",
+      "./assets/images/products/item-66-w2.jpg",
+      "./assets/images/products/item-66-w3.jpg"
+    ]
+  },
+  {
+    "id": 67,
+    "sku": "KOR-OPSIIX-SE",
+    "name": "Korg opsix Altered FM Synth",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Korg",
+    "price": 69500,
+    "rating": 4.8,
+    "inStock": false,
+    "image": "./assets/images/products/item-67-1.jpg",
+    "description": "6-операторный FM-синтезатор с удобными фейдерами операторов и встроенным осциллографом.",
+    "specs": {
+      "Бренд": "Korg",
+      "Артикул": "KOR-OPSIIX-SE",
+      "Категория": "Синтезаторы",
+      "Наличие": "Под заказ (7–14 дней)",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-67-1.jpg",
+      "./assets/images/products/item-67-3.jpg",
+      "./assets/images/products/item-67-w3.jpg"
+    ]
+  },
+  {
+    "id": 68,
+    "sku": "NOV-SUMMIT-16",
+    "name": "Novation Summit 16-Voice",
+    "category": "synthesizers",
+    "categoryLabel": "Синтезаторы",
+    "brand": "Novation",
+    "price": 239000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-68-w1.jpg",
+    "description": "16-голосный битембральный гибридный синтезатор с FPGA-осцилляторами и аналоговыми фильтрами.",
+    "specs": {
+      "Бренд": "Novation",
+      "Артикул": "NOV-SUMMIT-16",
+      "Категория": "Синтезаторы",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-68-w1.jpg",
+      "./assets/images/products/item-68-w2.jpg",
+      "./assets/images/products/item-68-w3.jpg"
+    ]
+  },
+  {
+    "id": 69,
+    "sku": "AKA-MPKMINI-M3",
+    "name": "Akai Professional MPK Mini Mk3",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Akai",
+    "price": 14900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-69-1.jpg",
+    "description": "Компактный 25-клавишный MIDI-контроллер с 8 пэдами MPC, OLED-экраном и 8 энкодерами.",
+    "specs": {
+      "Бренд": "Akai",
+      "Артикул": "AKA-MPKMINI-M3",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-69-1.jpg",
+      "./assets/images/products/item-69-w2.jpg",
+      "./assets/images/products/item-69-w3.jpg"
+    ]
+  },
+  {
+    "id": 70,
+    "sku": "ART-KEYLAB-49E",
+    "name": "Arturia KeyLab Essential 49 Mk3",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Arturia",
+    "price": 29900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-70-2.jpg",
+    "description": "49 клавиш, интеграция с DAW, фейдеры, энкодеры и пакет Analog Lab V в комплекте.",
+    "specs": {
+      "Бренд": "Arturia",
+      "Артикул": "ART-KEYLAB-49E",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-70-2.jpg",
+      "./assets/images/products/item-70-w2.jpg",
+      "./assets/images/products/item-70-w3.jpg"
+    ]
+  },
+  {
+    "id": 71,
+    "sku": "ART-MINILAB3-W",
+    "name": "Arturia MiniLab 3 White",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Arturia",
+    "price": 15900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-71-2.jpg",
+    "description": "Универсальный портативный MIDI-контроллер с 25 клавишами, 8 пэдами RGB и 4 фейдерами.",
+    "specs": {
+      "Бренд": "Arturia",
+      "Артикул": "ART-MINILAB3-W",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-71-2.jpg",
+      "./assets/images/products/item-71-w2.jpg",
+      "./assets/images/products/item-71-w3.jpg"
+    ]
+  },
+  {
+    "id": 72,
+    "sku": "NOV-LAUNCHK-49",
+    "name": "Novation Launchkey 49 Mk4",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Novation",
+    "price": 33900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-72-1.jpg",
+    "description": "Глубокая интеграция с Ableton Live, режимы Scale/Chord и 16 чувствительных пэдов.",
+    "specs": {
+      "Бренд": "Novation",
+      "Артикул": "NOV-LAUNCHK-49",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-72-1.jpg",
+      "./assets/images/products/item-72-2.jpg",
+      "./assets/images/products/item-72-3.jpg"
+    ]
+  },
+  {
+    "id": 73,
+    "sku": "NI-KONTROL-S61",
+    "name": "Native Instruments Kontrol S61 Mk3",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Native Instruments",
+    "price": 98000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-73-2.jpg",
+    "description": "Профессиональная клавиатура Fatar 61 клавиша с полифоническим послекасанием и Light Guide.",
+    "specs": {
+      "Бренд": "Native Instruments",
+      "Артикул": "NI-KONTROL-S61",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-73-2.jpg",
+      "./assets/images/products/item-73-3.jpg",
+      "./assets/images/products/item-73-w3.jpg"
+    ]
+  },
+  {
+    "id": 74,
+    "sku": "MAU-KEYST-61M3",
+    "name": "M-Audio Keystation 61 Mk3",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "M-Audio",
+    "price": 22900,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-74-1.jpg",
+    "description": "Полувзвешенная 61-клавишная USB-MIDI клавиатура с кнопками транспорта.",
+    "specs": {
+      "Бренд": "M-Audio",
+      "Артикул": "MAU-KEYST-61M3",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-74-1.jpg",
+      "./assets/images/products/item-74-2.jpg",
+      "./assets/images/products/item-74-w3.jpg"
+    ]
+  },
+  {
+    "id": 75,
+    "sku": "ROL-A88-MK2",
+    "name": "Roland A-88MKII MIDI Controller",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Roland",
+    "price": 119000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-75-1.jpg",
+    "description": "88-клавишный MIDI-контроллер с молоточковой механикой PHA-4 и USB-C.",
+    "specs": {
+      "Бренд": "Roland",
+      "Артикул": "ROL-A88-MK2",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-75-1.jpg",
+      "./assets/images/products/item-75-w2.jpg",
+      "./assets/images/products/item-75-w3.jpg"
+    ]
+  },
+  {
+    "id": 76,
+    "sku": "NEK-IMP-LX61",
+    "name": "Nektar Impact LX61+",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Nektar",
+    "price": 24500,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-76-2.jpg",
+    "description": "61 клавиша, 9 фейдеров и автоматический маппинг для популярных DAW.",
+    "specs": {
+      "Бренд": "Nektar",
+      "Артикул": "NEK-IMP-LX61",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-76-2.jpg",
+      "./assets/images/products/item-76-3.jpg",
+      "./assets/images/products/item-76-w3.jpg"
+    ]
+  },
+  {
+    "id": 77,
+    "sku": "KOR-MICROKEY-37",
+    "name": "Korg microKEY Air 37",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Korg",
+    "price": 18500,
+    "rating": 4.6,
+    "inStock": false,
+    "image": "./assets/images/products/item-77-1.jpg",
+    "description": "Беспроводная Bluetooth/USB MIDI-клавиатура с 37 мини-клавишами Natural Touch.",
+    "specs": {
+      "Бренд": "Korg",
+      "Артикул": "KOR-MICROKEY-37",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "Под заказ (7–14 дней)",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-77-1.jpg",
+      "./assets/images/products/item-77-2.jpg",
+      "./assets/images/products/item-77-w3.jpg"
+    ]
+  },
+  {
+    "id": 78,
+    "sku": "AKA-MPK249-PRO",
+    "name": "Akai Professional MPK249",
+    "category": "midi-keyboards",
+    "categoryLabel": "MIDI-клавиатуры",
+    "brand": "Akai",
+    "price": 48900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-78-w1.jpg",
+    "description": "49 полувзвешенных клавиш с aftertouch и 16 легендарными пэдами MPC с RGB-подсветкой.",
+    "specs": {
+      "Бренд": "Akai",
+      "Артикул": "AKA-MPK249-PRO",
+      "Категория": "MIDI-клавиатуры",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-78-w1.jpg",
+      "./assets/images/products/item-78-w2.jpg",
+      "./assets/images/products/item-78-w3.jpg"
+    ]
+  },
+  {
+    "id": 79,
+    "sku": "YAM-THR10II-WL",
+    "name": "Yamaha THR10II Wireless",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Yamaha",
+    "price": 49900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-79-1.jpg",
+    "description": "Настольный беспроводной стерео-комбоусилитель 20 Вт с аккумулятором и Bluetooth.",
+    "specs": {
+      "Бренд": "Yamaha",
+      "Артикул": "YAM-THR10II-WL",
+      "Категория": "Комбики и усилители",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-79-1.jpg",
+      "./assets/images/products/item-79-w2.jpg",
+      "./assets/images/products/item-79-w3.jpg"
+    ]
+  },
+  {
+    "id": 80,
+    "sku": "VOX-AC15-C1",
+    "name": "Vox AC15C1 Custom Tube Combo",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Vox",
+    "price": 89500,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-80-w1.jpg",
+    "description": "Культовый британский ламповый комбо 15 Вт с динамиком Celestion Greenback и тремоло.",
+    "specs": {
+      "Бренд": "Vox",
+      "Артикул": "VOX-AC15-C1",
+      "Категория": "Комбики и усилители",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-80-w1.jpg",
+      "./assets/images/products/item-80-w2.jpg",
+      "./assets/images/products/item-80-w3.jpg"
+    ]
+  },
+  {
+    "id": 81,
+    "sku": "ORA-CRUSH-35RT",
+    "name": "Orange Crush 35RT",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Orange",
+    "price": 36900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-81-w1.jpg",
+    "description": "Транзисторный комбоусилитель 35 Вт со встроенным тюнером, ревербератором и петлёй FX.",
+    "specs": {
+      "Бренд": "Orange",
+      "Артикул": "ORA-CRUSH-35RT",
+      "Категория": "Комбики и усилители",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-81-w1.jpg",
+      "./assets/images/products/item-81-w2.jpg",
+      "./assets/images/products/item-81-w3.jpg"
+    ]
+  },
+  {
+    "id": 82,
+    "sku": "MES-MARK5-35",
+    "name": "Mesa/Boogie Mark Five: 35 Combo",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Mesa/Boogie",
+    "price": 289000,
+    "rating": 5,
+    "inStock": false,
+    "image": "./assets/images/products/item-82-1.jpg",
+    "description": "Премиальный 2-канальный ламповый усилитель с 5-полосным графическим эквалайзером.",
+    "specs": {
+      "Бренд": "Mesa/Boogie",
+      "Артикул": "MES-MARK5-35",
+      "Категория": "Комбики и усилители",
+      "Наличие": "Под заказ (7–14 дней)",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-82-1.jpg",
+      "./assets/images/products/item-82-2.jpg",
+      "./assets/images/products/item-82-w3.jpg"
+    ]
+  },
+  {
+    "id": 83,
+    "sku": "FEN-RUMBLE-100",
+    "name": "Fender Rumble 100 Bass Combo",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Fender",
+    "price": 42900,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-83-3.jpg",
+    "description": "Сверхлёгкий басовый комбоусилитель 100 Вт (9.9 кг) с 12\" динамиком Eminence.",
+    "specs": {
+      "Бренд": "Fender",
+      "Артикул": "FEN-RUMBLE-100",
+      "Категория": "Комбики и усилители",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-83-3.jpg",
+      "./assets/images/products/item-83-w2.jpg",
+      "./assets/images/products/item-83-w3.jpg"
+    ]
+  },
+  {
+    "id": 84,
+    "sku": "LAN-CUB-SUPER12",
+    "name": "Laney Cub-Super12 Tube Combo",
+    "category": "amps",
+    "categoryLabel": "Комбики и усилители",
+    "brand": "Laney",
+    "price": 51900,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-84-1.jpg",
+    "description": "Одноканальный ламповый комбик 15 Вт / <1 Вт с бустом и футсвич-ревербератором.",
+    "specs": {
+      "Бренд": "Laney",
+      "Артикул": "LAN-CUB-SUPER12",
+      "Категория": "Комбики и усилители",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-84-1.jpg",
+      "./assets/images/products/item-84-2.jpg",
+      "./assets/images/products/item-84-3.jpg"
+    ]
+  },
+  {
+    "id": 85,
+    "sku": "SSL-2PLUS-MK2",
+    "name": "Solid State Logic SSL 2+ MkII",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "SSL",
+    "price": 38900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-85-1.jpg",
+    "description": "Студийный аудиоинтерфейс с аналоговой схемой Legacy 4K и двумя выходами на наушники.",
+    "specs": {
+      "Бренд": "SSL",
+      "Артикул": "SSL-2PLUS-MK2",
+      "Категория": "Микшеры и оборудование",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-85-1.jpg",
+      "./assets/images/products/item-85-2.jpg",
+      "./assets/images/products/item-85-3.jpg"
+    ]
+  },
+  {
+    "id": 86,
+    "sku": "UA-VOLT-276",
+    "name": "Universal Audio Volt 276",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Universal Audio",
+    "price": 39900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-86-2.jpg",
+    "description": "USB-аудиоинтерфейс со встроенным аналоговым компрессором на базе 1176.",
+    "specs": {
+      "Бренд": "Universal Audio",
+      "Артикул": "UA-VOLT-276",
+      "Категория": "Микшеры и оборудование",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-86-2.jpg",
+      "./assets/images/products/item-86-w2.jpg",
+      "./assets/images/products/item-86-w3.jpg"
+    ]
+  },
+  {
+    "id": 87,
+    "sku": "MID-M32R-LIVE",
+    "name": "Midas M32R Live Digital Console",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Midas",
+    "price": 325000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-87-w1.jpg",
+    "description": "Рэковый цифровой концертный микшер с 16 микрофонными предусилителями Midas PRO.",
+    "specs": {
+      "Бренд": "Midas",
+      "Артикул": "MID-M32R-LIVE",
+      "Категория": "Микшеры и оборудование",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-87-w1.jpg",
+      "./assets/images/products/item-87-w2.jpg",
+      "./assets/images/products/item-87-w3.jpg"
+    ]
+  },
+  {
+    "id": 88,
+    "sku": "SOU-UI24R-DIG",
+    "name": "Soundcraft Ui24R Digital Mixer",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Soundcraft",
+    "price": 118000,
+    "rating": 4.8,
+    "inStock": true,
+    "image": "./assets/images/products/item-88-1.jpg",
+    "description": "24-канальный цифровой микшер с управлением по Wi-Fi с любого планшета или браузера.",
+    "specs": {
+      "Бренд": "Soundcraft",
+      "Артикул": "SOU-UI24R-DIG",
+      "Категория": "Микшеры и оборудование",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-88-1.jpg",
+      "./assets/images/products/item-88-2.jpg",
+      "./assets/images/products/item-88-w3.jpg"
+    ]
+  },
+  {
+    "id": 89,
+    "sku": "MAC-PROFX12-V3",
+    "name": "Mackie ProFX12v3",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Mackie",
+    "price": 37900,
+    "rating": 4.7,
+    "inStock": true,
+    "image": "./assets/images/products/item-89-2.jpg",
+    "description": "12-канальный аналоговый микшер с преампами Onyx и процессором эффектов GigFX.",
+    "specs": {
+      "Бренд": "Mackie",
+      "Артикул": "MAC-PROFX12-V3",
+      "Категория": "Микшеры и оборудование",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-89-2.jpg",
+      "./assets/images/products/item-89-3.jpg",
+      "./assets/images/products/item-89-w3.jpg"
+    ]
+  },
+  {
+    "id": 90,
+    "sku": "ROD-CASTER-P2",
+    "name": "Rode Rodecaster Pro II",
+    "category": "mixers",
+    "categoryLabel": "Микшеры и оборудование",
+    "brand": "Rode",
+    "price": 79900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-90-1.jpg",
+    "description": "Интегрированная студия для подкастов, стримов и записи с преампами Revolution.",
+    "specs": {
+      "Бренд": "Rode",
+      "Артикул": "ROD-CASTER-P2",
+      "Категория": "Микшеры и оборудование",
+      "Наличие": "В наличии на складе",
+      "Гарантия": "12–24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-90-1.jpg",
+      "./assets/images/products/item-90-2.jpg",
+      "./assets/images/products/item-90-3.jpg"
+    ]
+  },
+  {
+    "id": 91,
+    "sku": "BTR-BOCCHI-LPC",
+    "name": "Gibson Les Paul Custom '68 Ebony (Hitori Gotoh / Bocchi Edition)",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Gibson",
+    "price": 425000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-91-1.jpg",
+    "description": "Та самая чёрная Gibson Les Paul Custom 1968 с золотой фурнитурой, на которой играла Хитори Гото (Bocchi) в Kessoku Band.",
+    "specs": {
+      "Серия": "Bocchi the Rock! (Hitori Gotoh)",
+      "Корпус": "Махагони с кленовым топом",
+      "Фурнитура": "Позолоченная (Gold Hardware)",
+      "Звукосниматели": "2 × Gibson 490R / 498T",
+      "Кейс": "Жёсткий кейс Gibson Custom",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-91-1.jpg",
+      "./assets/images/products/item-91-2.jpg",
+      "./assets/images/products/item-91-3.jpg"
+    ]
+  },
+  {
+    "id": 92,
+    "sku": "BTR-BOCCHI-PAC611",
+    "name": "Yamaha Pacifica 611VFM TBL (Hitori Gotoh / Bocchi Edition)",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Yamaha",
+    "price": 84900,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-92-w1.jpg",
+    "description": "Вторая гитара Хитори Гото из финала первого сезона Bocchi the Rock!: P-90 у грифа и хамбакер Seymour Duncan в бридже.",
+    "specs": {
+      "Серия": "Bocchi the Rock! (Hitori Gotoh)",
+      "Корпус": "Ольха + огненный клён",
+      "Звукосниматели": "Seymour Duncan SP90-1n + Custom 5",
+      "Бридж": "Wilkinson VS50-6",
+      "Колки": "Локовые Grover",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-92-w1.jpg",
+      "./assets/images/products/item-92-w2.jpg",
+      "./assets/images/products/item-92-w3.jpg"
+    ]
+  },
+  {
+    "id": 93,
+    "sku": "BTR-KITA-LPJR",
+    "name": "Gibson Les Paul Junior Double Cut Pelham Blue (Ikuyo Kita Edition)",
+    "category": "electric-guitars",
+    "categoryLabel": "Электрогитары",
+    "brand": "Gibson",
+    "price": 189000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-93-w1.jpg",
+    "description": "Гитара вокалистки и ритм-гитаристки Икуё Киты из Bocchi the Rock! Лёгкий корпус из красного дерева с одним датчиком Dogear P-90.",
+    "specs": {
+      "Серия": "Bocchi the Rock! (Ikuyo Kita)",
+      "Корпус": "Махагони, Double Cutaway",
+      "Цвет": "Pelham Blue",
+      "Звукосниматель": "1 × Gibson Dogear P-90",
+      "Страна производства": "США",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-93-w1.jpg",
+      "./assets/images/products/item-93-w2.jpg",
+      "./assets/images/products/item-93-w3.jpg"
+    ]
+  },
+  {
+    "id": 94,
+    "sku": "BTR-RYO-PBASS",
+    "name": "Fender Precision Bass Olympic White (Ryo Yamada Edition)",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Fender",
+    "price": 168000,
+    "rating": 5,
+    "inStock": true,
+    "image": "./assets/images/products/item-94-w1.jpg",
+    "description": "Классический 4-струнный Precision Bass цвета Olympic White с черепаховым пикгардом — основной инструмент басистки Рё Ямады.",
+    "specs": {
+      "Серия": "Bocchi the Rock! (Ryo Yamada)",
+      "Корпус": "Ольха (Olympic White)",
+      "Пикгард": "Tortoiseshell",
+      "Звукосниматель": "V-Mod II Split-Coil Precision",
+      "Кейс": "Фирменный кейс Fender",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-94-w1.jpg",
+      "./assets/images/products/item-94-w2.jpg",
+      "./assets/images/products/item-94-w3.jpg"
+    ]
+  },
+  {
+    "id": 95,
+    "sku": "BTR-KIKURI-TRB",
+    "name": "Yamaha TRB1004J (Kikuri Hiroi / SICK HACK Edition)",
+    "category": "bass-guitars",
+    "categoryLabel": "Бас-гитары",
+    "brand": "Yamaha",
+    "price": 115000,
+    "rating": 4.9,
+    "inStock": true,
+    "image": "./assets/images/products/item-95-w1.jpg",
+    "description": "4-струнный бас с активным 3-полосным эквалайзером и удлинённой мензурой 35\" — инструмент Кикури Хирои из группы SICK HACK.",
+    "specs": {
+      "Серия": "Bocchi the Rock! (Kikuri Hiroi)",
+      "Корпус": "Ольха + фигурный клён",
+      "Мензура": "35\" (889 мм)",
+      "Звукосниматели": "2 × Alnico V Hum-Canceled",
+      "Электроника": "Активный 3-полосный EQ",
+      "Гарантия": "24 месяца"
+    },
+    "images": [
+      "./assets/images/products/item-95-w1.jpg",
+      "./assets/images/products/item-95-w2.jpg"
+    ]
+  }
+]

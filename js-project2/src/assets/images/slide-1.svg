@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0D0C"/>
+      <stop offset="60%" stop-color="#161B18"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.22"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#g1)"/>
+  <circle cx="1020" cy="110" r="140" fill="none" stroke="#10B981" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1020" cy="110" r="95" fill="none" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M960 110 Q990 60 1020 110 T1080 110" fill="none" stroke="#10B981" stroke-width="4"/>
+  <text x="64" y="88" fill="#10B981" font-family="sans-serif" font-size="14" font-weight="700" letter-spacing="3">НОВАЯ КОЛЛЕКЦИЯ 2026</text>
+  <text x="64" y="132" fill="#F3F4F6" font-family="sans-serif" font-size="34" font-weight="700">Акустические и электрогитары</text>
+  <text x="64" y="168" fill="#9CA3AF" font-family="sans-serif" font-size="16">Fender, Gibson, Taylor, Yamaha и PRS с проверкой мастера перед отправкой</text>
+</svg>

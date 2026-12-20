@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoundCraft — Каталог музыкальных инструментов</title>
+  <link rel="stylesheet" href="./dist/style.css">
+  <link rel="stylesheet" href="./dist/mobile.css">
+</head>
+<body class="page" data-page="catalog">
+  <header class="header">
+    <div class="header__top">
+      <a href="./index.html" class="header__logo">
+        <span class="header__logo-mark" aria-hidden="true">SC</span>
+        <span class="header__logo-text">SoundCraft</span>
+      </a>
+
+      <button
+        type="button"
+        class="header__burger"
+        id="burgerBtn"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--has-submenu">
+            <a href="./index.html" class="nav__link nav__link--active">Каталог</a>
+            <ul class="nav__submenu" aria-label="Категории инструментов">
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=all" class="nav__submenu-link">Все инструменты</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=acoustic-guitars" class="nav__submenu-link">Акустические гитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=electric-guitars" class="nav__submenu-link">Электрогитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=bass-guitars" class="nav__submenu-link">Бас-гитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=drums" class="nav__submenu-link">Барабаны и ударные</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=pianos" class="nav__submenu-link">Рояли и пианино</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=synthesizers" class="nav__submenu-link">Синтезаторы</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=midi-keyboards" class="nav__submenu-link">MIDI-клавиатуры</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=amps" class="nav__submenu-link">Комбики и усилители</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=mixers" class="nav__submenu-link">Микшеры и студия</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a href="./gallery.html" class="nav__link">Галерея</a>
+          </li>
+          <li class="nav__item">
+            <a href="./contacts.html" class="nav__link">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <section class="slider" id="heroSlider" aria-label="Промо-слайдер">
+      <div class="slider__viewport">
+        <div class="slider__track" id="sliderTrack">
+          <article class="slider__slide">
+            <img src="./assets/images/slide-1.svg" alt="Акустические и электрогитары" class="slider__image">
+          </article>
+          <article class="slider__slide">
+            <img src="./assets/images/slide-2.svg" alt="Рояли, акустические и цифровые пианино" class="slider__image">
+          </article>
+          <article class="slider__slide">
+            <img src="./assets/images/slide-3.svg" alt="Барабаны, комбики, усилители и микшеры" class="slider__image">
+          </article>
+        </div>
+      </div>
+
+      <button type="button" class="slider__btn slider__btn--prev" id="sliderPrev" aria-label="Предыдущий слайд">
+        &#8249;
+      </button>
+      <button type="button" class="slider__btn slider__btn--next" id="sliderNext" aria-label="Следующий слайд">
+        &#8250;
+      </button>
+
+      <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Индикаторы слайдера"></div>
+    </section>
+  </header>
+
+  <nav class="breadcrumbs" id="breadcrumbs" aria-label="Хлебные крошки"></nav>
+
+  <main class="content" id="main">
+    <div class="content__inner">
+      <section class="catalog" aria-labelledby="catalogTitle">
+        <header class="catalog__header">
+          <div>
+            <h1 class="catalog__title" id="catalogTitle">Каталог музыкальных инструментов</h1>
+            <p class="catalog__subtitle" id="catalogCount">Загрузка ассортимента...</p>
+          </div>
+          <button type="button" class="button button--danger-outline" id="simulateErrorBtn">
+            Тест ошибки загрузки
+          </button>
+        </header>
+
+        <section class="controls" aria-label="Поиск, фильтрация и сортировка">
+          <div class="controls__group controls__group--search">
+            <label for="searchInput" class="controls__label">Поиск</label>
+            <input
+              type="search"
+              id="searchInput"
+              class="controls__input"
+              placeholder="Название, бренд, артикул или описание..."
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="controls__group">
+            <label for="categorySelect" class="controls__label">Категория</label>
+            <select id="categorySelect" class="controls__select">
+              <option value="all">Все категории</option>
+              <option value="acoustic-guitars">Акустические гитары</option>
+              <option value="electric-guitars">Электрогитары</option>
+              <option value="bass-guitars">Бас-гитары</option>
+              <option value="drums">Барабаны и ударные</option>
+              <option value="pianos">Рояли и пианино</option>
+              <option value="synthesizers">Синтезаторы</option>
+              <option value="midi-keyboards">MIDI-клавиатуры</option>
+              <option value="amps">Комбики и усилители</option>
+              <option value="mixers">Микшеры и оборудование</option>
+            </select>
+          </div>
+
+          <div class="controls__group">
+            <label for="sortSelect" class="controls__label">Сортировка</label>
+            <select id="sortSelect" class="controls__select">
+              <option value="default">По умолчанию</option>
+              <option value="price-asc">Цена: по возрастанию</option>
+              <option value="price-desc">Цена: по убыванию</option>
+              <option value="name-asc">Название: А–Я</option>
+              <option value="name-desc">Название: Я–А</option>
+            </select>
+          </div>
+        </section>
+
+        <div class="status-box status-box--loading" id="loadingState" hidden>
+          <p class="status-box__text">Загружаем инструменты из каталога...</p>
+        </div>
+
+        <div class="status-box status-box--error" id="errorState" role="alert" hidden>
+          <h2 class="status-box__title">Не удалось загрузить каталог</h2>
+          <p class="status-box__text" id="errorMessage">Произошла ошибка при обращении к источнику данных.</p>
+          <button type="button" class="button button--primary" id="retryBtn">Повторить загрузку</button>
+        </div>
+
+        <div class="status-box status-box--empty" id="emptyState" hidden>
+          <h2 class="status-box__title">Ничего не найдено</h2>
+          <p class="status-box__text">Попробуйте изменить поисковый запрос или выбрать другую категорию.</p>
+          <button type="button" class="button button--secondary" id="resetFiltersBtn">Сбросить фильтры</button>
+        </div>
+
+        <section class="catalog__grid" id="catalogGrid" aria-label="Список товаров"></section>
+
+        <nav class="pagination" id="pagination" aria-label="Навигация по страницам"></nav>
+      </section>
+
+      <footer class="footer">
+        <p class="footer__text">&copy; 2026 SoundCraft Music Store. Все права защищены.</p>
+        <p class="footer__meta">Акустика, клавишные, ударные и студийное оборудование</p>
+      </footer>
+    </div>
+  </main>
+
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modalCloseBtn" aria-label="Закрыть окно">&times;</button>
+      <div class="modal__content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <script defer src="./dist/bundle.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+@use 'variables' as v;
+
+%card-base {
+  background-color: v.$color-surface;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius-md;
+  transition: border-color v.$transition-fast, background-color v.$transition-fast;
+}
+
+%btn-reset {
+  appearance: none;
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+%control-field {
+  background-color: v.$color-bg-secondary;
+  color: v.$color-text-primary;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius-sm;
+  padding: 0.55rem 0.85rem;
+  font-family: inherit;
+  font-size: 0.92rem;
+  transition: border-color v.$transition-fast, box-shadow v.$transition-fast;
+
+  &:focus {
+    outline: none;
+    border-color: v.$color-accent;
+    box-shadow: 0 0 0 2px rgb(16 185 129 / 25%);
+  }
+}

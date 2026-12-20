@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoundCraft — Контакты и шоурум</title>
+  <link rel="stylesheet" href="./dist/style.css">
+  <link rel="stylesheet" href="./dist/mobile.css">
+</head>
+<body class="page" data-page="contacts">
+  <header class="header">
+    <div class="header__top">
+      <a href="./index.html" class="header__logo">
+        <span class="header__logo-mark" aria-hidden="true">SC</span>
+        <span class="header__logo-text">SoundCraft</span>
+      </a>
+
+      <button
+        type="button"
+        class="header__burger"
+        id="burgerBtn"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+      <nav class="nav" id="mainNav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li class="nav__item nav__item--has-submenu">
+            <a href="./index.html" class="nav__link">Каталог</a>
+            <ul class="nav__submenu" aria-label="Категории инструментов">
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=all" class="nav__submenu-link">Все инструменты</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=acoustic-guitars" class="nav__submenu-link">Акустические гитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=electric-guitars" class="nav__submenu-link">Электрогитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=bass-guitars" class="nav__submenu-link">Бас-гитары</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=drums" class="nav__submenu-link">Барабаны и ударные</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=pianos" class="nav__submenu-link">Рояли и пианино</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=synthesizers" class="nav__submenu-link">Синтезаторы</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=midi-keyboards" class="nav__submenu-link">MIDI-клавиатуры</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=amps" class="nav__submenu-link">Комбики и усилители</a>
+              </li>
+              <li class="nav__submenu-item">
+                <a href="./index.html?category=mixers" class="nav__submenu-link">Микшеры и студия</a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav__item">
+            <a href="./gallery.html" class="nav__link">Галерея</a>
+          </li>
+          <li class="nav__item">
+            <a href="./contacts.html" class="nav__link nav__link--active">Контакты</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <section class="slider" id="heroSlider" aria-label="Промо-слайдер">
+      <div class="slider__viewport">
+        <div class="slider__track" id="sliderTrack">
+          <article class="slider__slide">
+            <img src="./assets/images/slide-1.svg" alt="Акустические и электрогитары" class="slider__image">
+          </article>
+          <article class="slider__slide">
+            <img src="./assets/images/slide-2.svg" alt="Рояли, акустические и цифровые пианино" class="slider__image">
+          </article>
+          <article class="slider__slide">
+            <img src="./assets/images/slide-3.svg" alt="Барабаны, комбики, усилители и микшеры" class="slider__image">
+          </article>
+        </div>
+      </div>
+
+      <button type="button" class="slider__btn slider__btn--prev" id="sliderPrev" aria-label="Предыдущий слайд">
+        &#8249;
+      </button>
+      <button type="button" class="slider__btn slider__btn--next" id="sliderNext" aria-label="Следующий слайд">
+        &#8250;
+      </button>
+
+      <div class="slider__dots" id="sliderDots" role="tablist" aria-label="Индикаторы слайдера"></div>
+    </section>
+  </header>
+
+  <nav class="breadcrumbs" id="breadcrumbs" aria-label="Хлебные крошки"></nav>
+
+  <main class="content" id="main">
+    <div class="content__inner">
+      <section class="contacts" aria-labelledby="contactsTitle">
+        <header class="contacts__header">
+          <h1 class="contacts__title" id="contactsTitle">Контакты и шоурум SoundCraft</h1>
+          <p class="contacts__subtitle">
+            Приходите протестировать гитары, клавишные, ударные и студийное оборудование в наших комнатах прослушивания.
+          </p>
+        </header>
+
+        <div class="contacts__layout">
+          <aside class="contacts__info">
+            <article class="contacts__card">
+              <h2 class="contacts__card-title">Флагманский шоурум</h2>
+              <dl class="contacts__list">
+                <div class="contacts__row">
+                  <dt class="contacts__term">Адрес</dt>
+                  <dd class="contacts__desc">г. Москва, ул. Неглинная, д. 14, стр. 1</dd>
+                </div>
+                <div class="contacts__row">
+                  <dt class="contacts__term">Телефон</dt>
+                  <dd class="contacts__desc">
+                    <a href="tel:+74951234567" class="contacts__link">+7 (495) 123-45-67</a>
+                  </dd>
+                </div>
+                <div class="contacts__row">
+                  <dt class="contacts__term">Email</dt>
+                  <dd class="contacts__desc">
+                    <a href="mailto:hello@soundcraft.ru" class="contacts__link">hello@soundcraft.ru</a>
+                  </dd>
+                </div>
+                <div class="contacts__row">
+                  <dt class="contacts__term">Режим работы</dt>
+                  <dd class="contacts__desc">Ежедневно с 10:00 до 21:00</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="contacts__card">
+              <h2 class="contacts__card-title">Сервисная мастерская</h2>
+              <p class="contacts__note">
+                Отстройка мензуры, замена ладов, настройка акустических роялей и диагностика ламповых усилителей.
+              </p>
+            </article>
+          </aside>
+
+          <section class="contacts__map-section" aria-label="Карта проезда">
+            <div class="contacts__map-wrapper">
+              <iframe
+                title="Карта расположения шоурума SoundCraft"
+                class="contacts__map"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=37.6135%2C55.7585%2C37.6285%2C55.7665&amp;layer=mapnik&amp;marker=55.7625%2C37.6210"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <p class="contacts__map-caption">
+              Метка на карте: шоурум SoundCraft (55.7625° N, 37.6210° E).
+              <a
+                href="https://www.openstreetmap.org/?mlat=55.7625&amp;mlon=37.6210#map=16/55.7625/37.6210"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contacts__link"
+              >
+                Открыть большую карту
+              </a>
+            </p>
+          </section>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p class="footer__text">&copy; 2026 SoundCraft Music Store. Все права защищены.</p>
+        <p class="footer__meta">Акустика, клавишные, ударные и студийное оборудование</p>
+      </footer>
+    </div>
+  </main>
+
+  <script defer src="./dist/bundle.js"></script>
+</body>
+</html>

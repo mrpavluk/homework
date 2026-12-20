@@ -1,0 +1,27 @@
+// Цветовая палитра (чёрно-зелёная тёмная тема)
+$color-bg-primary: #0b0d0c;
+$color-bg-secondary: #111513;
+$color-surface: #161b18;
+$color-surface-elevated: #1d2420;
+$color-border: #26302b;
+$color-accent: #10b981;
+$color-accent-bright: #22c55e;
+$color-accent-hover: #34d399;
+$color-text-primary: #f3f4f6;
+$color-text-secondary: #9ca3af;
+$color-danger: #ef4444;
+$color-danger-bg: rgb(239 68 68 / 12%);
+
+// Типографика
+$font-family-base: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+// Брейкпоинты
+$bp-tablet: 992px;
+$bp-mobile: 640px;
+
+// Отступы и радиусы
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 14px;
+$container-max: 1280px;
+$transition-fast: 0.2s ease;
